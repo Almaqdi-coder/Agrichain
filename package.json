@@ -1,0 +1,26 @@
+{
+  "name": "agrichain-supervisor-review",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "frontend": "node frontend/start-local.cjs",
+    "chain": "npm --prefix backend run node",
+    "deploy": "npm --prefix backend run deploy:local && node scripts/sync-deployment.cjs",
+    "sync": "node scripts/sync-deployment.cjs",
+    "prepare-demo": "node scripts/prepare-demo.cjs",
+    "test:storage": "npm --prefix frontend test",
+    "test:contract": "npm --prefix backend test",
+    "chain:import": "node backend/scripts/chain-files.js import",
+    "chain:backup": "node backend/scripts/chain-files.js backup",
+    "chain:verify": "node backend/scripts/chain-files.js verify",
+    "chain:new": "node backend/scripts/persistent-node.js --new",
+    "test:persistence": "node --test --test-concurrency=1 backend/test/persistence.test.js",
+    "upgrade:products": "npm --prefix backend run compile:products && node scripts/upgrade-products.cjs",
+    "test:products": "npm --prefix backend run test:products",
+    "upgrade:packages": "npm --prefix backend run compile:packages && node scripts/upgrade-packages.cjs",
+    "test:packages": "npm --prefix backend run test:packages",
+    "upgrade:assurance": "npm --prefix backend run compile:assurance && node scripts/upgrade-assurance.cjs",
+    "upgrade:inputs": "npm --prefix backend run compile:inputs && node scripts/upgrade-inputs.cjs",
+    "share": "node scripts/start-sharing.cjs"
+  }
+}

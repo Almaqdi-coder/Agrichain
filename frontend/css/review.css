@@ -1,0 +1,218 @@
+.review-page {
+  background: #f3f6f3;
+  color: #17372b;
+}
+.review-header {
+  padding: 24px max(5vw, 20px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #dce6df;
+  gap: 16px;
+}
+.review-brand {
+  font-weight: 800;
+  font-size: 24px;
+  color: #205c40;
+  text-decoration: none;
+}
+.review-brand span {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: #66766c;
+}
+.review-header nav {
+  display: flex;
+  gap: 10px;
+}
+.review-main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 24px;
+}
+.review-main > h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.16;
+  margin: 15px 0;
+}
+.review-intro {
+  max-width: 760px;
+  line-height: 1.8;
+  color: #62756a;
+}
+.review-panel {
+  padding: 28px;
+  margin: 24px 0;
+}
+.review-panel h2 {
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+.review-panel p {
+  line-height: 1.7;
+  color: #66766c;
+}
+.review-metrics,
+.review-scope {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.review-metrics article {
+  background: #fff;
+  border: 1px solid #dce6df;
+  border-radius: 12px;
+  padding: 22px;
+}
+.review-metrics strong {
+  font-size: 25px;
+  display: block;
+  margin: 8px 0;
+}
+.review-metrics small {
+  overflow-wrap: anywhere;
+}
+.review-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.review-controls select {
+  max-width: 480px;
+  padding: 12px;
+  border: 1px solid #dce6df;
+  border-radius: 8px;
+  background: #fff;
+}
+.review-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+.review-heading label {
+  font-size: 12px;
+}
+.review-scope article {
+  padding: 16px;
+  background: #f6f8f5;
+  border-radius: 10px;
+}
+.review-scope strong {
+  display: block;
+}
+.review-panel code,
+#receipt-content code {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+.review-panel summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.review-panel li {
+  padding: 8px 0;
+  line-height: 1.6;
+}
+#receipt-dialog {
+  width: min(850px, 94vw);
+  max-height: 85vh;
+  margin: auto;
+  border: 1px solid #ccdcd0;
+  border-radius: 18px;
+  padding: 28px;
+  color: #17372b;
+}
+#receipt-dialog::backdrop {
+  background: #12312488;
+}
+#receipt-content {
+  padding-top: 20px;
+}
+#receipt-content dl {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 12px;
+}
+#receipt-content dd {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#receipt-content pre {
+  background: #f0f4f1;
+  padding: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  border-radius: 8px;
+}
+.review-empty {
+  padding: 18px;
+  color: #687b70;
+}
+.review-error {
+  color: #a52c27 !important;
+}
+.review-facts {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.review-facts span {
+  padding: 8px 12px;
+  background: #e8f2ec;
+  border-radius: 8px;
+  font-size: 12px;
+}
+#review-status {
+  font-size: 13px;
+  padding: 14px;
+  background: #e8f2ec;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+.review-panel .btn {
+  white-space: normal;
+}
+.console-metrics small {
+  max-width: 100px;
+}
+.hero-console code {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .review-metrics,
+  .review-scope {
+    grid-template-columns: 1fr;
+  }
+  .review-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .review-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .review-main {
+    padding: 25px 16px;
+  }
+  .review-panel {
+    padding: 20px;
+  }
+  .review-controls select {
+    max-width: 100%;
+    width: 100%;
+  }
+  #receipt-content dl {
+    grid-template-columns: 1fr;
+  }
+  .review-panel table {
+    min-width: 650px;
+  }
+}

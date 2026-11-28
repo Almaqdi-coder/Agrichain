@@ -1,0 +1,10 @@
+AGRICHAIN DEMONSTRATION EVIDENCE
+
+This file is sample data for testing IPFS uploads and document retrieval.
+It is not a genuine agricultural, organic, quality or origin certificate.
+
+Product: Demonstration coffee batch
+Issuing body: Local Test Certification
+Assessment: Example only; no physical inspection has been performed.
+
+No personal information or confidential details are included.

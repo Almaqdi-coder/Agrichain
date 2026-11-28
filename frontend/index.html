@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trace coffee, honey and dates from producer to sealed package, certification and delivery with AgriChain.">
+  <title>AgriChain | Product Traceability</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/live.css">
+  <link rel="stylesheet" href="css/review.css">
+  <link rel="stylesheet" href="css/experience.css">
+<link rel="stylesheet" href="css/green-flow.css">
+<link rel="stylesheet" href="css/package-tracking.css">
+<link rel="stylesheet" href="css/workspace-ux.css?v=20261011"><link rel="stylesheet" href="css/packaging-plans.css"><link rel="stylesheet" href="css/final-polish.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#177447">
+<link rel="stylesheet" href="css/modern-workspace.css"><link rel="stylesheet" href="css/producer-complete.css"><link rel="stylesheet" href="css/staff-complete.css"><link rel="stylesheet" href="css/operations.css">
+</head>
+<body>
+  <a href="#main-content" id="skip-workspace" class="skip-workspace">Skip to current workspace</a>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 18 2 18 2s2 5.5-.2 10.2C16.3 15.5 13.8 17 11 17"/><path d="M2 21c3-5 7-8 13-10"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v2h5.5m5.5-2v2H12v2"/></symbol>
+    <symbol id="i-sensor" viewBox="0 0 24 24"><path d="M12 2v12"/><circle cx="12" cy="17" r="4"/><path d="M8 6a6 6 0 0 0 0 8M16 6a6 6 0 0 1 0 8"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><rect x="3" y="15" width="6" height="6"/><path d="M15 15h2v2h-2zM19 15h2v6h-2M15 19h2v2h-2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9 5-9-5 9-5 9 5Z"/><path d="m3 8 9 5 9-5v8l-9 5-9-5V8Z"/><path d="M12 13v8"/></symbol>
+    <symbol id="i-farm" viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11"/><path d="M7 21v-7h10v7M9 10h6"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6"/><circle cx="12" cy="16" r="2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v11h16V10M3 10l2-6h14l2 6"/><path d="M8 21v-6h8v6M3 10c0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2-7 4 14 2-7h6"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M14 14.8V5a4 4 0 0 0-8 0v9.8a6 6 0 1 0 8 0Z"/><path d="M10 6v10"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 2s7 7 7 13a7 7 0 0 1-14 0c0-6 7-13 7-13Z"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 6h16v14H3z"/><path d="M3 8V5a2 2 0 0 1 2-2h12v3M15 12h6v4h-6z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v11h14V10M9 21v-7h6v7"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="#" onclick="showScreen('home');return false;">
+      <span class="brand-mark"><svg><use href="#i-leaf"></use></svg></span>
+      <span><strong>AgriChain</strong><small>Trusted Produce Network</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#home-how" onclick="showScreen('home')">How it works</a><a href="#home-products" onclick="showScreen('home')">Our produce</a><a href="review.html">Blockchain records</a></nav>
+    <div class="header-actions">
+      <span class="network-pill"><span class="status-dot"></span> Local blockchain</span>
+      <button class="btn btn-dark btn-sm" onclick="showScreen('home');setTimeout(()=>document.getElementById('role-access').scrollIntoView({behavior:'smooth'}),50)">
+        <svg><use href="#i-wallet"></use></svg> Open Workspace
+      </button>
+      <button id="navBack" class="btn btn-ghost btn-sm" style="display:none" onclick="showScreen('home')">Back to site</button>
+      <div id="navRole" class="role-chip" style="display:none"></div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="screen active" id="screen-home"><div id="modern-home"><div class="wrap"><section class="hero" id="home-overview"><div><span class="eyebrow">Rooted in Yemen. Recorded with care.</span><h1>Good produce.<br>Clear origins.<br><em>Trust you can trace.</em></h1><p class="intro">Discover the journey behind your honey, coffee and dates. Check the certificate and follow the package in your hands.</p><form class="verify" id="home-seal-form"><label for="home-seal">Check your product’s seal</label><div class="inputline"><input id="home-seal" placeholder="Enter seal number" required autocomplete="off"><button class="button" type="submit">Verify →</button></div><p class="hint">Find the seal number beside the QR code on your package.</p><p class="error" id="home-seal-error" role="alert"></p></form><div class="qrline"><span>Have a QR label?</span><button class="textbutton" id="home-scan">Scan with your phone camera ↗</button></div></div><div class="visual"><img src="assets/farm-honey.png" alt="Beehives among green farms and rocky hills in a Hadramout-inspired landscape"><span class="smalltag">HADRAMOUT · YEMEN</span><div class="caption"><span class="eyebrow">A connection to the land</span><h2>Every harvest has a story.<br>Know yours.</h2><p>Producer · Certificate · Package journey</p></div></div></section><section class="strip" aria-label="What you can verify"><div><strong><span class="dot">01</span>Know the producer</strong><p>See the recorded origin of your product.</p></div><div><strong><span class="dot">02</span>Check the certificate</strong><p>Review its issuer, status and supporting records.</p></div><div><strong><span class="dot">03</span>Follow the package</strong><p>Trace recorded handovers using its unique seal.</p></div></section><section class="section" id="home-products"><div class="sectionhead"><div><span class="eyebrow">From our land</span><h2>Distinct produce.<br>A shared story of origin.</h2></div><p>Built for agricultural products from Hadramout and beyond, with a record for each batch and a journey for each package.</p></div><div class="products"><article class="product"><img loading="lazy" src="assets/farm-honey.png" alt="Beehives on a farm"><h3>Honey</h3><p>From the apiary to the sealed jar.</p></article><article class="product"><img loading="lazy" src="assets/farm-coffee.png" alt="Coffee growing on terraced hills"><h3>Coffee</h3><p>From the hillside to the packed harvest.</p></article><article class="product"><img loading="lazy" src="assets/farm-dates.png" alt="Date palms in an agricultural valley"><h3>Dates</h3><p>From the palm grove to your package.</p></article></div></section><section class="how" id="home-how"><div><span class="eyebrow">A little check. A clearer picture.</span><h2>Start with<br>the seal.</h2><button class="textbutton" onclick="document.getElementById('home-seal').focus();document.getElementById('home-seal-form').scrollIntoView({block:'center'})">Verify a product ↑</button></div><div class="steps"><div><span class="num">01 / FIND</span><h3>Scan or enter</h3><p>Use your package’s QR label or type its seal number.</p></div><div><span class="num">02 / CHECK</span><h3>Read the record</h3><p>Check the product, certificate status and packaging information.</p></div><div><span class="num">03 / TRACE</span><h3>Explore its journey</h3><p>Follow the recorded steps from production through delivery.</p></div></div></section><p style="font-size:11px;margin:25px 0 45px;color:#85907f">Records support traceability. Physical assurance depends on inspection, controlled handling and intact seals.</p></div></div>
+
+
+      
+
+      
+
+      <details class="home-journey"><summary>Explore the full product journey</summary><section class="section journey-section">
+        <div class="section-heading"><div class="eyebrow"><span></span> Product journey</div><h2>One origin. Every package accounted for.</h2><p>Choose a packing route, then select a step to see what happens next.</p><div class="product-tabs"><button id="route-controlled" aria-pressed="true">Organisation packed</button><button id="route-standard" aria-pressed="false">Producer packed</button></div></div>
+        <div class="journey" id="journey-steps">
+          <div class="journey-track"></div>
+          <div class="journey-item"><span>01</span><div class="journey-icon"><svg><use href="#i-box"></use></svg></div><h3>Input Supplier</h3><p>Registers agricultural inputs and compliance information.</p></div>
+          <div class="journey-item"><span>02</span><div class="journey-icon"><svg><use href="#i-farm"></use></svg></div><h3>Producer</h3><p>Registers coffee, honey or dates with production evidence.</p></div>
+          <div class="journey-item"><span>03</span><div class="journey-icon"><svg><use href="#i-cert"></use></svg></div><h3>Certifier</h3><p>Reviews the batch and records certification evidence.</p></div>
+          <div class="journey-item"><span>04</span><div class="journey-icon"><svg><use href="#i-box"></use></svg></div><h3>Packager</h3><p>For controlled assurance, the organisation seals inspected goods and releases them.</p></div>
+          <div class="journey-item"><span>05</span><div class="journey-icon"><svg><use href="#i-truck"></use></svg></div><h3>Transporter</h3><p>Records logistics checkpoints and condition data.</p></div>
+          <div class="journey-item"><span>06</span><div class="journey-icon"><svg><use href="#i-store"></use></svg></div><h3>Retailer</h3><p>Confirms receipt and exposes verification to consumers.</p></div>
+          <div class="journey-item"><span>07</span><div class="journey-icon"><svg><use href="#i-search"></use></svg></div><h3>Consumer</h3><p>Verifies the final product history before purchase.</p></div>
+        </div>
+<div id="journey-detail" class="next-action" aria-live="polite"></div>
+      </section></details>
+
+
+      <section class="section workspace-access" id="role-access">
+        <div class="section-heading split-heading">
+          <div><div class="eyebrow"><span></span> Role-based workspace</div><h2>Enter the platform as a supply-chain participant.</h2></div>
+          <p>Choose your workspace, then connect its authorised wallet. Your role determines which records you can sign.</p>
+        </div>
+        <div class="workspace-grid">
+          <button class="workspace-card" onclick="selectRole('admin')"><span class="workspace-icon"><svg><use href="#i-users"></use></svg></span><span><strong>Administrator</strong><small>Stakeholder access & registration</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+          <button class="workspace-card" onclick="selectRole('supplier')"><span class="workspace-icon"><svg><use href="#i-box"></use></svg></span><span><strong>Input Supplier</strong><small>Agricultural input records</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+          <button class="workspace-card" onclick="selectRole('farmer')"><span class="workspace-icon"><svg><use href="#i-farm"></use></svg></span><span><strong>Producer</strong><small>Production & evidence</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+          <button class="workspace-card" onclick="selectRole('certifier')"><span class="workspace-icon"><svg><use href="#i-cert"></use></svg></span><span><strong>Certifier</strong><small>Compliance & certification</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+          <button class="workspace-card" onclick="selectRole('transporter')"><span class="workspace-icon"><svg><use href="#i-truck"></use></svg></span><span><strong>Transporter</strong><small>Shipment checkpoints</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+          <button class="workspace-card" onclick="selectRole('retailer')"><span class="workspace-icon"><svg><use href="#i-store"></use></svg></span><span><strong>Retailer</strong><small>Receipt & QR readiness</small></span><svg class="arrow"><use href="#i-arrow"></use></svg></button>
+        </div>
+      </section>
+
+      
+    </section>
+
+    <!-- APPLICATION WORKSPACES -->
+    <section class="screen app-screen" id="screen-admin">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">ADMINISTRATION</div><button class="side-link active"><svg><use href="#i-home"></use></svg> Overview</button><button class="side-link"><svg><use href="#i-users"></use></svg> Stakeholders</button><button class="side-link"><svg><use href="#i-blocks"></use></svg> Transactions</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>NETWORK</small><strong>Local blockchain</strong></span></div></aside>
+        <div class="app-content">
+          <div class="app-title"><div><span class="page-kicker">Administrator workspace</span><h1>Stakeholder Management</h1><p>Register authorized participants and review their blockchain registration records.</p></div><span class="wallet-badge"><svg><use href="#i-wallet"></use></svg> Connect your role wallet</span></div>
+          <div class="kpi-row"><div class="kpi"><span>Registered stakeholders</span><strong>06</strong><small>Across the supply chain</small></div><div class="kpi"><span>Active roles</span><strong>05</strong><small>Write-access roles</small></div><div class="kpi"><span>Network</span><strong class="text-value">Local development</strong><small>Ethereum testnet</small></div></div>
+          <div class="app-grid two">
+            <div class="panel"><div class="panel-head"><div><small>NEW RECORD</small><h2>Register Stakeholder</h2></div><span class="panel-icon"><svg><use href="#i-users"></use></svg></span></div><div id="admin-alert"></div><div class="form-grid"><div class="form-group"><label>Organization / Name</label><input id="reg-name" placeholder="e.g. Green Valley Farms"></div><div class="form-group"><label>Ethereum Address</label><input id="reg-address" placeholder="0x..."></div><div class="form-group full"><label>Assign Role</label><select id="reg-role"><option value="">Select a role</option><option>Input Supplier</option><option value="Farmer">Producer</option><option>Certifier</option><option>Transporter</option><option>Retailer</option></select></div></div><div class="form-actions"><button class="btn btn-primary" onclick="registerStakeholder()">Register on Blockchain</button></div></div>
+            <div class="panel activity-panel"><div class="panel-head"><div><small>NETWORK ACTIVITY</small><h2>Recent Events</h2></div><span class="live"><i></i> LIVE</span></div><div class="activity-list"><div><span class="activity-icon"><svg><use href="#i-cert"></use></svg></span><p><strong>Certificate issued</strong><small>CERT-001 · BATCH-001</small></p><time>2m</time></div><div><span class="activity-icon"><svg><use href="#i-farm"></use></svg></span><p><strong>Batch registered</strong><small>BATCH-001 · Premium Arabica</small></p><time>18m</time></div><div><span class="activity-icon"><svg><use href="#i-sensor"></use></svg></span><p><strong>IoT reading received</strong><small>Farm sensor gateway</small></p><time>24m</time></div></div></div>
+          </div>
+          <div class="panel"><div class="panel-head"><div><small>REGISTRY</small><h2>Registered Stakeholders</h2></div></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Wallet Address</th><th>Role</th><th>Block</th><th>Transaction</th></tr></thead><tbody id="admin-table-body"></tbody></table></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-screen" id="screen-supplier">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">INPUT SUPPLIER</div><button class="side-link active"><svg><use href="#i-box"></use></svg> Input Records</button><button class="side-link"><svg><use href="#i-blocks"></use></svg> Transactions</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>NETWORK</small><strong>Local blockchain</strong></span></div></aside>
+        <div class="app-content">
+          <div class="app-title"><div><span class="page-kicker">Input supplier workspace</span><h1>Agricultural Input Registry</h1><p>Create an auditable record for inputs used in agricultural production.</p></div><span class="wallet-badge"><svg><use href="#i-wallet"></use></svg> Supplier wallet</span></div>
+          <div class="panel"><div class="panel-head"><div><small>NEW INPUT</small><h2>Record Agricultural Input</h2></div><span class="panel-icon"><svg><use href="#i-box"></use></svg></span></div><div id="supplier-alert"></div><div class="form-grid three"><div class="form-group"><label>Input Type</label><select id="inp-type"><option value="">Select type</option><option>Organic Fertilizer</option><option>Seed</option><option>Bio Pesticide</option></select></div><div class="form-group"><label>Product Name</label><input id="inp-product" placeholder="Product name"></div><div class="form-group"><label>Quantity</label><input id="inp-qty" placeholder="e.g. 25 kg"></div><div class="form-group"><label>Application Date</label><input type="date" id="inp-date"></div><div class="form-group"><label>Field / Plot</label><input id="inp-field" placeholder="e.g. Plot A-12"></div><div class="form-group"><label>Compliance</label><select id="inp-compliance"><option value="">Select status</option><option>Compliant</option><option>Pending Review</option></select></div><div class="form-group full"><label>IPFS Document CID</label><input id="inp-cid" placeholder="Optional document CID"></div><div class="form-group full"><label>Notes</label><textarea id="inp-notes" placeholder="Supporting details"></textarea></div></div><div class="form-actions"><button class="btn btn-primary" onclick="recordInput()">Record Input</button></div></div>
+          <div class="panel"><div class="panel-head"><div><small>ON-CHAIN HISTORY</small><h2>Input Records</h2></div></div><div id="inputs-empty" class="empty-state">No input records yet.</div><div id="inputs-table" class="table-wrap" style="display:none"><table><thead><tr><th>ID</th><th>Type</th><th>Product</th><th>Quantity</th><th>Date</th><th>Compliance</th><th>Transaction</th></tr></thead><tbody id="inputs-tbody"></tbody></table></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-screen" id="screen-farmer">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">FARM OPERATIONS</div><button class="side-link active"><svg><use href="#i-farm"></use></svg> Batches</button><button class="side-link"><svg><use href="#i-sensor"></use></svg> IoT Monitor</button><button class="side-link"><svg><use href="#i-blocks"></use></svg> Transactions</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>SENSOR GATEWAY</small><strong>Connected</strong></span></div></aside>
+        <div class="app-content">
+          <div class="app-title"><div><span class="page-kicker">Producer workspace</span><h1>Product Batches & Monitoring</h1><p>Register coffee, honey and dates, and track their declared origin and custody.</p></div><span class="live"><i></i> SENSOR FEED ACTIVE</span></div>
+          <div class="sensor-dashboard"><div class="sensor-card"><svg><use href="#i-temp"></use></svg><span><small>Temperature</small><strong><b id="s-temp">24.6</b>°C</strong><em>Normal range</em></span></div><div class="sensor-card"><svg><use href="#i-droplet"></use></svg><span><small>Humidity</small><strong><b id="s-hum">68</b>%</strong><em>Stable</em></span></div><div class="sensor-card"><svg><use href="#i-leaf"></use></svg><span><small>Soil moisture</small><strong><b id="s-soil">56</b>%</strong><em>Optimal</em></span></div><div class="sensor-card wide"><svg><use href="#i-map"></use></svg><span><small>Sensor location</small><strong id="s-gps">4.47000, 101.38000</strong><em>Latest gateway reading</em></span><button class="btn btn-secondary btn-sm" onclick="refreshSensors()">Refresh feed</button></div></div>
+          <div class="panel"><div class="panel-head"><div><small>NEW BATCH</small><h2>Register Product Batch</h2></div><span class="panel-icon"><svg><use href="#i-farm"></use></svg></span></div><div id="farmer-alert"></div><div class="form-grid three"><div class="form-group"><label>Product Name</label><input id="bat-name" placeholder="e.g. Hadramout honey"></div><div class="form-group"><label>Variety</label><input id="bat-variety" placeholder="e.g. Arabica"></div><div class="form-group"><label>Weight</label><input id="bat-weight" placeholder="e.g. 120 kg"></div><div class="form-group"><label>Harvest Date</label><input type="date" id="bat-harvest"></div><div class="form-group"><label>Production Location</label><input id="bat-location" placeholder="District, Hadramout, Yemen"></div><div class="form-group"><label>Declared Origin</label><input id="bat-gi" placeholder="Producer-declared origin; not a GI certification"></div><div class="form-group full"><label>Linked Input IDs</label><input id="bat-inputs" placeholder="e.g. INP-001"></div></div><div class="form-actions"><button class="btn btn-primary" onclick="registerBatch()">Register Batch</button></div></div>
+          <div class="panel"><div class="panel-head"><div><small>BATCH REGISTRY</small><h2>Registered Batches</h2></div></div><div id="batches-empty" class="empty-state">No batches registered yet.</div><div id="batches-table" class="table-wrap" style="display:none"><table><thead><tr><th>Batch</th><th>Product</th><th>Variety</th><th>Origin</th><th>Stage</th><th>Transaction</th></tr></thead><tbody id="batches-tbody"></tbody></table></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-screen" id="screen-certifier">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">CERTIFICATION</div><button class="side-link active"><svg><use href="#i-cert"></use></svg> Certificates</button><button class="side-link"><svg><use href="#i-shield"></use></svg> Compliance</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>NETWORK</small><strong>Local blockchain</strong></span></div></aside>
+        <div class="app-content">
+          <div class="app-title"><div><span class="page-kicker">Certifier workspace</span><h1>Certification Console</h1><p>Review a batch and create a traceable certification record with supporting evidence.</p></div><span class="wallet-badge"><svg><use href="#i-shield"></use></svg> Certifier access</span></div>
+          <div class="panel"><div class="panel-head"><div><small>ISSUE CERTIFICATE</small><h2>Certification Record</h2></div><span class="panel-icon"><svg><use href="#i-cert"></use></svg></span></div><div id="cert-alert"></div><div class="form-grid three"><div class="form-group"><label>Batch ID</label><input id="cert-batch" placeholder="BATCH-001"></div><div class="form-group"><label>Certification Type</label><select id="cert-type"><option value="">Select type</option><option>Organic</option><option>Quality Assurance</option><option>Origin Verification</option></select></div><div class="form-group"><label>Certification Body</label><input id="cert-body" placeholder="Certification authority"></div><div class="form-group"><label>Expiry Date</label><input type="date" id="cert-expiry"></div><div class="form-group"><label>Evidence File</label><input type="file" id="cert-file"></div><div class="form-group full"><label>Assessment Notes</label><textarea id="cert-notes" placeholder="Review notes and observations"></textarea></div></div><div class="form-actions"><button class="btn btn-primary" onclick="issueCert()">Issue Certificate</button></div></div>
+          <div class="panel"><div class="panel-head"><div><small>CERTIFICATE LEDGER</small><h2>Issued Certificates</h2></div></div><div id="certs-empty" class="empty-state">No certificates issued yet.</div><div id="certs-table" class="table-wrap" style="display:none"><table><thead><tr><th>Certificate</th><th>Batch</th><th>Type</th><th>Body</th><th>Status</th><th>Transaction</th></tr></thead><tbody id="certs-tbody"></tbody></table></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-screen" id="screen-transporter">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">LOGISTICS</div><button class="side-link active"><svg><use href="#i-truck"></use></svg> Shipments</button><button class="side-link"><svg><use href="#i-sensor"></use></svg> Conditions</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>TRACKING</small><strong>Connected</strong></span></div></aside>
+        <div class="app-content"><div class="app-title"><div><span class="page-kicker">Transporter workspace</span><h1>Shipment Tracking</h1><p>Record logistics checkpoints and transport conditions for registered batches.</p></div><span class="live"><i></i> TRACKING ACTIVE</span></div>
+          <div class="panel"><div class="panel-head"><div><small>CHECKPOINT</small><h2>Record Shipment Update</h2></div><span class="panel-icon"><svg><use href="#i-truck"></use></svg></span></div><div id="tr-alert"></div><div class="form-grid two-col"><div class="form-group"><label>Batch ID</label><input id="tr-batch" placeholder="BATCH-001"></div><div class="form-group"><label>Current Location</label><input id="tr-location" placeholder="Distribution hub / city"></div><div class="form-group"><label>Temperature °C</label><input id="tr-temp" type="number" step="0.1" placeholder="24.6"></div><div class="form-group"><label>Shipment Status</label><select id="tr-status"><option value="">Select status</option><option>Collected</option><option>In Transit</option><option>Delivered</option></select></div></div><div class="form-actions"><button class="btn btn-primary" onclick="confirmShipment()">Record Checkpoint</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen app-screen" id="screen-retailer">
+      <div class="app-shell">
+        <aside class="sidebar"><div class="sidebar-title">RETAIL</div><button class="side-link active"><svg><use href="#i-store"></use></svg> Received Batches</button><button class="side-link"><svg><use href="#i-qr"></use></svg> QR Verification</button><div class="sidebar-bottom"><span class="status-dot"></span><span><small>PUBLIC VERIFY</small><strong>Ready</strong></span></div></aside>
+        <div class="app-content"><div class="app-title"><div><span class="page-kicker">Retailer workspace</span><h1>Retail Receipt & Verification</h1><p>Confirm product receipt and prepare the batch for public consumer verification.</p></div><span class="wallet-badge"><svg><use href="#i-store"></use></svg> Retail access</span></div>
+          <div class="panel"><div class="panel-head"><div><small>RECEIPT</small><h2>Confirm Batch Receipt</h2></div><span class="panel-icon"><svg><use href="#i-qr"></use></svg></span></div><div id="rt-alert"></div><div class="form-grid two-col"><div class="form-group"><label>Batch ID</label><input id="rt-batch" placeholder="BATCH-001"></div><div class="form-group"><label>Retail Outlet</label><input id="rt-outlet" placeholder="Outlet name / location"></div></div><div class="form-actions"><button class="btn btn-primary" onclick="confirmRetailReceipt()">Confirm Receipt</button><button class="btn btn-ghost" onclick="previewBatch(document.getElementById('rt-batch').value)">Preview Consumer View</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen verify-screen" id="screen-consumer">
+      <div class="verify-hero">
+        <div class="verify-copy"><div class="eyebrow light"><span></span> Public product verification</div><h1>Verify before you trust.</h1><p>Enter the batch ID printed on the product or obtained from its QR code to inspect the recorded supply-chain history.</p></div>
+        <div class="verify-search-card"><label for="verify-id">Package seal number</label><div class="search-control"><svg><use href="#i-search"></use></svg><input id="verify-id" placeholder="Read the seal on the package"><button onclick="verifyProduct()">Verify Product</button></div><div class="search-foot"><span>No wallet required</span></div></div>
+      </div>
+      <div class="verify-content">
+        <div id="consumer-alert"></div>
+        <div id="verify-result" style="display:none">
+          <div class="verification-status">
+            <div class="trust-mark" id="trust-dot"><svg><use href="#i-shield"></use></svg></div>
+            <div><span class="status-overline">AUTHENTICATION RESULT</span><h2 id="trust-title">Verified Product</h2><p id="trust-desc">The batch record is available for verification.</p></div>
+            <div class="trust-meter"><span>Trust status</span><div class="trust-bar-bg"><div id="trust-bar"></div></div></div>
+          </div>
+          <div class="verify-layout">
+            <div class="verify-main">
+              <div class="panel product-record"><div class="panel-head"><div><small>PRODUCT RECORD</small><h2 id="v-name">—</h2></div><span class="verified-badge"><svg><use href="#i-shield"></use></svg> Registry record</span></div><div class="detail-grid"><div><span>Batch ID</span><strong id="v-id">—</strong></div><div><span>Variety</span><strong id="v-variety">—</strong></div><div><span>Quantity</span><strong id="v-weight">—</strong></div><div><span>Production date</span><strong id="v-harvest">—</strong></div><div><span>Origin</span><strong id="v-location">—</strong></div></div></div>
+              <div class="panel"><div class="panel-head"><div><small>CHAIN OF CUSTODY</small><h2>Supply Chain Progress</h2></div></div><div id="batch-steps" class="steps"></div></div>
+              <div class="panel"><div class="panel-head"><div><small>PROVENANCE</small><h2>Recorded Product History</h2></div></div><div id="provenance-timeline" class="timeline"></div></div>
+              <div class="panel"><div class="panel-head"><div><small>IOT EVIDENCE</small><h2>Environmental Records</h2></div><span class="live"><i></i> SENSOR DATA</span></div><div id="v-sensors" class="sensor-grid"></div></div>
+            </div>
+            <aside class="verify-side"><div class="panel certificate-panel"><span class="cert-seal"><svg><use href="#i-cert"></use></svg></span><small>CERTIFICATION</small><h3>Digital Certificate</h3><div id="v-cert-body" class="certificate-content"></div></div><div class="panel blockchain-card"><small>BLOCKCHAIN PROOF</small><h3>Transparent by design</h3><p>Confirmed records are read from the selected local blockchain registry.</p><div class="chain-row"><span>Network</span><strong>Local development</strong></div><div class="chain-row"><span>Storage</span><strong>IPFS</strong></div></div></aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand footer-brand"><span class="brand-mark"><svg><use href="#i-leaf"></use></svg></span><span><strong>AgriChain</strong><small>Trusted Produce Network</small></span></div>
+    <p>Product traceability for Hadramout, Yemen.</p>
+    <span>Academic prototype · 2026</span>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <div id="modal-tx" class="modal" onclick="if(event.target===this)closeModal()">
+    <div class="modal-card"><button class="modal-close" onclick="closeModal()" aria-label="Close">×</button><span class="modal-icon"><svg><use href="#i-blocks"></use></svg></span><small>BLOCKCHAIN TRANSACTION</small><h3>Record submitted successfully</h3><p>Check the confirmed transaction hash and block below.</p><div class="modal-data"><span>Transaction hash</span><code id="modal-hash">—</code></div><div class="modal-data"><span>Block number</span><strong id="modal-block">—</strong></div><button class="btn btn-primary full-btn" onclick="closeModal()">Continue</button></div>
+  </div>
+
+  <script src="js/vendor/ethers.umd.min.js"></script><script src="js/shared-connection.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/sensors.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/supplier.js"></script>
+  <script src="js/farmer.js"></script>
+  <script src="js/certifier.js"></script>
+  <script src="js/consumer.js"></script>
+  <script src="js/logistics.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/registries.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/ipfs.js"></script>
+  <script src="js/live.js"></script>
+  <script src="js/experience.js"></script>
+<script src="js/journey.js"></script>
+<script src="js/package-tracking.js?v=20261011"></script><script src="js/workflow-fixes.js?v=20261011"></script>
+<script src="js/assurance-flow.js?v=20261011"></script><script src="js/packaging-plan-core.js"></script><script src="js/packaging-plans.js"></script><script src="js/vendor/jsQR.js"></script><script src="js/workspace-ux.js?v=20261012"></script>
+<script src="js/final-polish.js"></script><script src="js/modern-workspace.js"></script><script src="js/producer-complete.js"></script><script src="js/staff-complete.js"></script>
+<script src="js/operations.js"></script>
+</body>
+</html>
